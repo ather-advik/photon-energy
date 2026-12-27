@@ -2,7 +2,7 @@
 
 Convert wavelength to photon energy in joules and electronvolts.
 
-Category: Physics. Experimental educational software; AI assistance was used.
+Category: Physics. 
 
 ## Run
 
